@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="AGV chassis design">
+  <rect width="1200" height="900" fill="#f6f8fa"/>
+  <path d="M0 652h1200v248H0z" fill="#e8edf2"/>
+  <g stroke="#d7dee5" stroke-width="2">
+    <path d="M0 150h1200M0 300h1200M0 450h1200M0 600h1200"/>
+    <path d="M150 0v900M300 0v900M450 0v900M600 0v900M750 0v900M900 0v900M1050 0v900"/>
+  </g>
+  <g transform="translate(160 176)">
+    <path d="M100 350l118-180h540l116 180-118 128H218z" fill="#465564" stroke="#17202a" stroke-width="18"/>
+    <path d="M238 214h484l68 106H170z" fill="#eef2f6"/>
+    <rect x="312" y="246" width="334" height="128" fill="#242a31"/>
+    <rect x="360" y="282" width="238" height="56" fill="#d86c2b"/>
+    <circle cx="266" cy="486" r="92" fill="#17202a"/>
+    <circle cx="266" cy="486" r="42" fill="#f6f8fa"/>
+    <circle cx="708" cy="486" r="92" fill="#17202a"/>
+    <circle cx="708" cy="486" r="42" fill="#f6f8fa"/>
+    <rect x="150" y="370" width="654" height="42" fill="#d86c2b"/>
+    <rect x="410" y="116" width="138" height="70" fill="#242a31"/>
+    <path d="M478 116V50" stroke="#17202a" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="478" cy="40" r="22" fill="#d86c2b"/>
+  </g>
+  <g fill="#17202a" opacity=".72" font-family="Arial, sans-serif" font-size="24" font-weight="700">
+    <text x="70" y="80">AGV CHASSIS / SERVICEABLE STRUCTURE</text>
+    <text x="70" y="838">ASSEMBLY DEBUG / LOAD LAYOUT / STRUCTURAL NODE OPTIMIZATION</text>
+  </g>
+  <rect x="58" y="48" width="1084" height="804" fill="none" stroke="#17202a" stroke-width="4"/>
+</svg>

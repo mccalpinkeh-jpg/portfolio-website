@@ -1,0 +1,379 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+img {
+  display: block;
+}
+
+.print-only {
+  display: none;
+}
+
+@layer components {
+  .section {
+    @apply mx-auto max-w-6xl px-5 py-16 md:py-20;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 13mm;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+    background: #ffffff !important;
+  }
+
+  body {
+    min-width: 0;
+    background: #ffffff !important;
+    color: #111827 !important;
+    font-size: 10.5pt;
+    line-height: 1.45;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  img,
+  svg {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  p,
+  li,
+  figcaption,
+  span,
+  div,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    color: #111827 !important;
+  }
+
+  .print-hide,
+  video,
+  [role="dialog"],
+  .fixed,
+  .sticky,
+  button[type="button"] > .print-hide {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .min-h-screen,
+  .min-h-\[calc\(100vh-73px\)\] {
+    min-height: 0 !important;
+  }
+
+  .bg-ink,
+  .bg-surface,
+  .bg-white,
+  .bg-white\/90,
+  .bg-white\/95 {
+    background: #ffffff !important;
+  }
+
+  .border,
+  .border-b,
+  .border-t,
+  .border-l-2 {
+    border-color: #cbd5e1 !important;
+  }
+
+  main {
+    display: block !important;
+  }
+
+  #home,
+  .print-section {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    background: #ffffff !important;
+  }
+
+  #home {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  #home > div {
+    display: block !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  #home h1 {
+    max-width: none !important;
+    font-size: 25pt !important;
+    line-height: 1.15 !important;
+    margin: 0 0 8mm !important;
+  }
+
+  #home p {
+    max-width: none !important;
+    font-size: 11pt !important;
+    line-height: 1.6 !important;
+    margin-top: 0 !important;
+  }
+
+  #home img {
+    width: 92mm !important;
+    max-height: 62mm !important;
+    object-fit: contain !important;
+    margin-top: 10mm !important;
+    border: 1px solid #cbd5e1 !important;
+  }
+
+  .print-section {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .print-section > .max-w-3xl,
+  .print-section > div,
+  .print-section .max-w-6xl {
+    max-width: none !important;
+  }
+
+  .print-section h2 {
+    font-size: 18pt !important;
+    line-height: 1.2 !important;
+    margin: 0 0 5mm !important;
+  }
+
+  .print-section h3 {
+    font-size: 13pt !important;
+    line-height: 1.3 !important;
+  }
+
+  .print-section p {
+    font-size: 10pt !important;
+    line-height: 1.55 !important;
+  }
+
+  #about .grid,
+  #skills .grid,
+  #awards .grid,
+  .print-contact .grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 4mm !important;
+    margin-top: 5mm !important;
+  }
+
+  #projects > .mt-10 {
+    display: block !important;
+    margin-top: 0 !important;
+  }
+
+  .project-card {
+    display: block !important;
+    overflow: visible !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 0 8mm !important;
+    background: #ffffff !important;
+  }
+
+  .project-card-featured {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .project-card-featured ~ .project-card-featured {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .project-card-secondary {
+    display: none !important;
+  }
+
+  .project-card > img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 62mm !important;
+    object-fit: contain !important;
+    border-bottom: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+  }
+
+  .project-card > div {
+    padding: 5mm !important;
+  }
+
+  .project-card h3 {
+    font-size: 16pt !important;
+    line-height: 1.25 !important;
+    margin: 4mm 0 2mm !important;
+  }
+
+  .project-card .grid,
+  .project-card .flex {
+    gap: 2.5mm !important;
+  }
+
+  .project-card [class*="rounded"],
+  #skills article,
+  #awards article,
+  #awards div,
+  .print-contact a,
+  .print-contact div {
+    border-radius: 0 !important;
+  }
+
+  .project-card .mt-4,
+  .project-card .mt-5,
+  .print-project-details {
+    margin-top: 4mm !important;
+  }
+
+  .project-card span,
+  .project-card p,
+  .project-card li {
+    font-size: 9.6pt !important;
+    line-height: 1.45 !important;
+  }
+
+  .project-card [class*="text-xs"] {
+    font-size: 8.5pt !important;
+  }
+
+  .print-block {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-top: 5mm;
+  }
+
+  .print-block h4 {
+    font-size: 12pt !important;
+    line-height: 1.25 !important;
+    margin: 0 0 3mm !important;
+    padding-top: 3mm;
+    border-top: 1px solid #cbd5e1;
+  }
+
+  .print-result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3mm;
+  }
+
+  .print-result-grid article {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border: 1px solid #cbd5e1;
+    padding: 3mm;
+  }
+
+  .print-result-grid h5 {
+    font-size: 10pt !important;
+    margin: 0 0 1.5mm !important;
+  }
+
+  .print-result-grid p {
+    margin: 0 !important;
+  }
+
+  .print-image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4mm;
+  }
+
+  .print-image-grid figure {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin: 0;
+    border: 1px solid #cbd5e1;
+    padding: 2.5mm;
+  }
+
+  .print-image-grid img {
+    width: 100% !important;
+    height: 42mm !important;
+    object-fit: contain !important;
+    background: #ffffff !important;
+  }
+
+  .print-image-grid figcaption {
+    margin-top: 1.8mm;
+    font-size: 8.5pt !important;
+    line-height: 1.35 !important;
+  }
+
+  #skills article,
+  #awards > div,
+  #awards .mt-10 > div,
+  .print-contact a,
+  .print-contact .border {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+  }
+
+  #skills article {
+    padding: 4mm !important;
+  }
+
+  #skills .min-h-20 {
+    min-height: 0 !important;
+  }
+
+  #contact,
+  .print-contact {
+    color: #111827 !important;
+    background: #ffffff !important;
+  }
+
+  .print-contact {
+    padding: 0 !important;
+    border-top: 0 !important;
+  }
+
+  .print-contact a,
+  .print-contact .border {
+    padding: 3mm !important;
+  }
+}

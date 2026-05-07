@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="smart hardware enclosure">
+  <rect width="1200" height="900" fill="#f6f8fa"/>
+  <g stroke="#d7dee5" stroke-width="2">
+    <path d="M0 128h1200M0 256h1200M0 384h1200M0 512h1200M0 640h1200M0 768h1200"/>
+    <path d="M128 0v900M256 0v900M384 0v900M512 0v900M640 0v900M768 0v900M896 0v900M1024 0v900"/>
+  </g>
+  <g transform="translate(250 138)">
+    <path d="M126 176h448c70 0 126 56 126 126v224c0 70-56 126-126 126H126C56 652 0 596 0 526V302c0-70 56-126 126-126z" fill="#465564" stroke="#17202a" stroke-width="18"/>
+    <path d="M166 236h368c44 0 80 36 80 80v178c0 44-36 80-80 80H166c-44 0-80-36-80-80V316c0-44 36-80 80-80z" fill="#f6f8fa"/>
+    <rect x="184" y="310" width="332" height="58" fill="#242a31"/>
+    <rect x="184" y="408" width="220" height="32" fill="#d86c2b"/>
+    <g fill="#17202a">
+      <circle cx="116" cy="302" r="18"/>
+      <circle cx="584" cy="302" r="18"/>
+      <circle cx="116" cy="522" r="18"/>
+      <circle cx="584" cy="522" r="18"/>
+    </g>
+    <path d="M154 112h392l64 64H90z" fill="#d86c2b"/>
+    <path d="M154 692h392l64-40H90z" fill="#242a31"/>
+  </g>
+  <g fill="#17202a" opacity=".72" font-family="Arial, sans-serif" font-size="24" font-weight="700">
+    <text x="70" y="80">SMART HARDWARE / ENCLOSURE DFM</text>
+    <text x="70" y="838">SERVO SYSTEM / CANOPEN MODEL / MULTI-JOINT SIMULATION</text>
+  </g>
+  <rect x="58" y="48" width="1084" height="804" fill="none" stroke="#17202a" stroke-width="4"/>
+</svg>

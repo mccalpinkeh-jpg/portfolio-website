@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="robotic arm assembly">
+  <rect width="1200" height="900" fill="#f6f8fa"/>
+  <path d="M0 720h1200v180H0z" fill="#e8edf2"/>
+  <g stroke="#d7dee5" stroke-width="2">
+    <path d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200M0 600h1200"/>
+    <path d="M120 0v900M240 0v900M360 0v900M480 0v900M600 0v900M720 0v900M840 0v900M960 0v900M1080 0v900"/>
+  </g>
+  <g transform="translate(178 165)">
+    <rect x="110" y="468" width="350" height="82" fill="#242a31"/>
+    <rect x="178" y="386" width="214" height="88" fill="#465564"/>
+    <circle cx="285" cy="386" r="92" fill="#f6f8fa" stroke="#17202a" stroke-width="28"/>
+    <circle cx="285" cy="386" r="28" fill="#d86c2b"/>
+    <path d="M350 322l242-176 72 92-255 178z" fill="#465564"/>
+    <circle cx="608" cy="190" r="78" fill="#f6f8fa" stroke="#17202a" stroke-width="24"/>
+    <circle cx="608" cy="190" r="22" fill="#d86c2b"/>
+    <path d="M672 188l240 86-36 104-248-94z" fill="#465564"/>
+    <circle cx="884" cy="328" r="58" fill="#f6f8fa" stroke="#17202a" stroke-width="20"/>
+    <path d="M930 322l88-42 28 60-88 44z" fill="#242a31"/>
+    <path d="M996 262l58-18M1008 398l60 18" stroke="#17202a" stroke-linecap="round" stroke-width="20"/>
+  </g>
+  <g fill="#17202a" opacity=".72" font-family="Arial, sans-serif" font-size="24" font-weight="700">
+    <text x="70" y="80">JOINT MODULE / STRUCTURAL LAYOUT</text>
+    <text x="70" y="838">MECHANICAL DESIGN / MOTION CHECK / PROTOTYPE DEBUG</text>
+  </g>
+  <rect x="58" y="48" width="1084" height="804" fill="none" stroke="#17202a" stroke-width="4"/>
+</svg>
